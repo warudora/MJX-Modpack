@@ -428,3 +428,9 @@ file = "mods/Farmer-s-Delight.pw.toml"
 hash-format = "sha256"
 hash = "f6c0e56abfc7373f825c0462d70227254749690fb97c9286617bf60d757b8ab3"
 metafile = true
+
+[[files]]
+file = "mods/Yuushya-Modelling.pw.toml"
+hash-format = "sha256"
+hash = "a249a8562ac14a07779228b5c101cc193b3a5f715a3341246bbbb5445eaf61ad"
+metafile = true

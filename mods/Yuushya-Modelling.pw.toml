@@ -1,0 +1,12 @@
+name = "Yuushya Modelling"
+filename = "yuushya_modelling-1.20.1-2.4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/RxVV6ldg/versions/WzbFqM04/yuushya_modelling-1.20.1-2.4.1.jar"
+hash-format = "sha512"
+hash = "d9fc5f22cbe87c35b6ac3dc0359529b7898ae3c09216ef3d8bae72cd6b8df563fafabf19b23d4658a3a31e6cba5fac2e0c8dce2e2ad4b2bbb1e8be49e0d63b93"
+
+[update.modrinth]
+mod-id = "RxVV6ldg"
+version = "WzbFqM04"
