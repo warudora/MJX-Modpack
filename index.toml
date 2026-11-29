@@ -168,11 +168,6 @@ hash-format = "sha256"
 metafile = true
 
 [[files]]
-file = "mods/japansuburbia.pw.toml"
-hash = "21fe0232b703dcb2be079a402ef4d44c03a4f40af06e6e1bd6b4eae1f833ad37"
-metafile = true
-
-[[files]]
 file = "mods/jcm.pw.toml"
 hash = "974fffe62913a80398fd85010099946446bd734541b12798d5ecd42b6fd8c116"
 hash-format = "sha256"
@@ -434,3 +429,9 @@ metafile = true
 file = "mods/mjxservice-1.1.4-all.jar"
 hash-format = "sha256"
 hash = "1e3e53f1426de5248336d51f43c13fef0f2e71f0a5e1505fe2c7db102cf975d5"
+
+[[files]]
+file = "mods/JapanSuburbia.pw.toml"
+hash-format = "sha256"
+hash = "ca4fc75ba198ed552f4b7a1a61a6f090401235407b3f23f630c3ef0a75334c58"
+metafile = true
