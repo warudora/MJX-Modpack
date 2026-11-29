@@ -11,6 +11,11 @@ hash = "819bee83c3c29196d523c9c8d971d8d730b7ec081846e2541dab0bac7e80b58b"
 metafile = true
 
 [[files]]
+file = "mods/Farmer-s-Delight.pw.toml"
+hash = "6a49cdb5ac8e4d74bd537a050bcb9ed7c9e4acfd76fbde03b7ae4f4ca6e880c1"
+metafile = true
+
+[[files]]
 file = "mods/Forgematica.pw.toml"
 hash = "5b3e2f33b9f779c601932e437030e5866c5cf99b5cfc58a547361c360106011f"
 metafile = true
@@ -40,8 +45,8 @@ hash = "3e9b6453f551f1dd6ca59413ba2de88c12d5221e95a4a7a9b8f130227bdf4c83"
 metafile = true
 
 [[files]]
-file = "mods/Quick-Skin.pw.toml"
-hash = "1f8ea9d3fbec31afda6d8d174156893a56020f6e2be5b7621ccac8cc566dab11"
+file = "mods/Yuushya-Modelling.pw.toml"
+hash = "f0439fffb87366346e4c79ac6f4fac02e61be3617abb4a72a0c445a457053b68"
 metafile = true
 
 [[files]]
@@ -255,6 +260,10 @@ hash = "bd1a0c08c50ea2a69fe24eed2c25500234b432909f6059043511a620a769d8ed"
 metafile = true
 
 [[files]]
+file = "mods/mjxservice-1.1.4-all.jar"
+hash = "1e3e53f1426de5248336d51f43c13fef0f2e71f0a5e1505fe2c7db102cf975d5"
+
+[[files]]
 file = "mods/modern-furniture.pw.toml"
 hash = "c0ae7a71230ac72316b07ad8e29432fde16d6dba376f16cb769469670a85cb7b"
 metafile = true
@@ -296,7 +305,7 @@ metafile = true
 
 [[files]]
 file = "mods/project-1029454.pw.toml"
-hash = "fad42cf1625fd8593e35ee57a03c8be815e3d72dd91c69107eb58fe54af4bce5"
+hash = "fa3b0d57055966c50303b6905865d3ea81d06703766da33622501c15e035c04d"
 metafile = true
 
 [[files]]
@@ -398,20 +407,3 @@ metafile = true
 file = "mods/yuushya-townscape.pw.toml"
 hash = "09ee0e772a635a1eda5f22bda6b0368b4f24c5c786adf1a43e26d001e70b4a87"
 metafile = true
-
-[[files]]
-file = "mods/Farmer-s-Delight.pw.toml"
-hash-format = "sha256"
-hash = "f6c0e56abfc7373f825c0462d70227254749690fb97c9286617bf60d757b8ab3"
-metafile = true
-
-[[files]]
-file = "mods/Yuushya-Modelling.pw.toml"
-hash-format = "sha256"
-hash = "a249a8562ac14a07779228b5c101cc193b3a5f715a3341246bbbb5445eaf61ad"
-metafile = true
-
-[[files]]
-file = "mods/mjxservice-1.1.4-all.jar"
-hash-format = "sha256"
-hash = "1e3e53f1426de5248336d51f43c13fef0f2e71f0a5e1505fe2c7db102cf975d5"
