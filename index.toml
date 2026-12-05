@@ -436,3 +436,8 @@ file = "mods/WaBlock---Japanese-Building-Materials.pw.toml"
 hash-format = "sha256"
 hash = "f541c314824ca914070ee87507231ce173c1cab557365c79c9bea52431bbc6cd"
 metafile = true
+
+[[files]]
+file = "mods/MTR-Super-customEV-forge-0.1+1.20.1.jar"
+hash-format = "sha256"
+hash = "5ec96bee19e4f714ef44576156a62268820f8f20874bdd5928b89b3094ff891c"
