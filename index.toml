@@ -384,11 +384,6 @@ hash = "d45dc47dbcb2dc69bf3137ab589cc33ab887e09fab948475e8e507fedfc3139c"
 metafile = true
 
 [[files]]
-file = "mods/wablock.pw.toml"
-hash = "2f86cb04f761c1b805a9ad704dfa0fd299634be71a21af35557ec00b64ca3bf8"
-metafile = true
-
-[[files]]
 file = "mods/wacanvas.pw.toml"
 hash = "c0b113edbbf0572748d90409f3bc9cfebfc7cfb42a42184d97968978eb655205"
 metafile = true
@@ -435,3 +430,9 @@ metafile = true
 file = "mods/mjxservice-1.1.4-all.jar"
 hash-format = "sha256"
 hash = "1e3e53f1426de5248336d51f43c13fef0f2e71f0a5e1505fe2c7db102cf975d5"
+
+[[files]]
+file = "mods/WaBlock---Japanese-Building-Materials.pw.toml"
+hash-format = "sha256"
+hash = "f541c314824ca914070ee87507231ce173c1cab557365c79c9bea52431bbc6cd"
+metafile = true
