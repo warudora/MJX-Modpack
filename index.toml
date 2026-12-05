@@ -168,11 +168,6 @@ hash-format = "sha256"
 metafile = true
 
 [[files]]
-file = "mods/japansuburbia.pw.toml"
-hash = "21fe0232b703dcb2be079a402ef4d44c03a4f40af06e6e1bd6b4eae1f833ad37"
-metafile = true
-
-[[files]]
 file = "mods/jcm.pw.toml"
 hash = "974fffe62913a80398fd85010099946446bd734541b12798d5ecd42b6fd8c116"
 hash-format = "sha256"
@@ -389,11 +384,6 @@ hash = "d45dc47dbcb2dc69bf3137ab589cc33ab887e09fab948475e8e507fedfc3139c"
 metafile = true
 
 [[files]]
-file = "mods/wablock.pw.toml"
-hash = "2f86cb04f761c1b805a9ad704dfa0fd299634be71a21af35557ec00b64ca3bf8"
-metafile = true
-
-[[files]]
 file = "mods/wacanvas.pw.toml"
 hash = "c0b113edbbf0572748d90409f3bc9cfebfc7cfb42a42184d97968978eb655205"
 metafile = true
@@ -431,6 +421,23 @@ hash = "a249a8562ac14a07779228b5c101cc193b3a5f715a3341246bbbb5445eaf61ad"
 metafile = true
 
 [[files]]
+file = "mods/JapanSuburbia.pw.toml"
+hash-format = "sha256"
+hash = "ca4fc75ba198ed552f4b7a1a61a6f090401235407b3f23f630c3ef0a75334c58"
+metafile = true
+
+[[files]]
 file = "mods/mjxservice-1.1.4-all.jar"
 hash-format = "sha256"
 hash = "1e3e53f1426de5248336d51f43c13fef0f2e71f0a5e1505fe2c7db102cf975d5"
+
+[[files]]
+file = "mods/WaBlock---Japanese-Building-Materials.pw.toml"
+hash-format = "sha256"
+hash = "f541c314824ca914070ee87507231ce173c1cab557365c79c9bea52431bbc6cd"
+metafile = true
+
+[[files]]
+file = "mods/MTR-Super-customEV-forge-0.1+1.20.1.jar"
+hash-format = "sha256"
+hash = "5ec96bee19e4f714ef44576156a62268820f8f20874bdd5928b89b3094ff891c"

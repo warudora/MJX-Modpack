@@ -1,0 +1,12 @@
+name = "WaBlock - 日本建材 Japanese Building Materials"
+filename = "wablock-1.20.1-2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/j8RX43Bl/versions/nukhdbO5/wablock-1.20.1-2.0.jar"
+hash-format = "sha512"
+hash = "056156558c15c195007c82751e81418dd2edf589d649d757eb75415f45438786926655b53d0d815fed787385dee2befdd9f3088e676cb39af63ac0ffa1741920"
+
+[update.modrinth]
+mod-id = "j8RX43Bl"
+version = "nukhdbO5"
